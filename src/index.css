@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+body {
+  @apply bg-zinc-950 text-zinc-100 m-0;
+  min-height: 100vh;
+}
+
+/* Custom scrollbar for dark theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-zinc-900;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-zinc-700 rounded;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-zinc-600;
+}
+
+/* Textarea and input styling */
+textarea, input {
+  @apply font-mono text-sm;
+}
